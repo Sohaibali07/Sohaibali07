@@ -1,64 +1,27 @@
-<p align="center">
-  <a href="https://github.com">
-    <img src="https://vercel.app" alt="Hello, my name is soap" />
-  </a>
-</p>
+# 💫 About Me:
+🔭 I’m currently working on academics <br>👯 I’m looking to collaborate on projects<br>🤝 I’m looking for help with hardware <br>🌱 I’m currently learning Linux <br>💬 Ask me about tech <br>⚡ Fun fact I am soapy 
 
-<p align="center">
-  <img src="https://demolab.com!" alt="Typing headlines" />
-</p>
 
-### 🚀 About Me
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Sohaib._.2nd) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/sohaib_ali_09_anime) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@soap_soaperson) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://youtube.com/@sohaib_ali_archives?si=4jW6DYBDk72x6YKE) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:alisiraj2288@gmail.com) 
 
-- 🔭 I'm currently working on **Linux**  
-- 🌱 I'm currently learning **Python**  
-- ⚡ Fun fact: **I love free and open-source software**  
-- 😄 Pronouns: **He / him**
+# 💻 Tech Stack:
+![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Sohaibali07&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Sohaibali07&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Sohaibali07&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-### 🛠️ Tech Stack
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Sohaibali07&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-<p align="left">
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="HTML5" />
-  <img src="https://shields.io" alt="CSS3" />
-  <img src="https://shields.io" alt="Lua" />
-  <img src="https://shields.io" alt="GitHub" />
-  <img src="https://shields.io" alt="Linux" />
-  <img src="https://shields.io" alt="VS Code" />
-</p>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
 
-### 🔗 Connect With Me
-
-<p align="left">
-  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://shields.io" alt="Instagram" />
-  </a>
-  <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://shields.io" alt="YouTube" />
-  </a>
-  <a href="mailto:alisiraj2288@gmail.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://shields.io" alt="Email" />
-  </a>
-</p>
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://vercel.app" alt="Sohaibali07's GitHub stats" />
-  <img height="165" src="https://vercel.app" alt="Top Languages" />
-</p>
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://workers.dev" alt="Sohaibali07's activity graph" />
-</p>
-
-### 💭 Dev Quote
-
-<p align="center">
-  <img src="https://vercel.app" alt="Dev quote" />
-</p>
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Sohaibali07&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-<p align="center"><i>⭐️ From <a href="https://github.com">Sohaibali07</a></i></p>
+[![](https://komarev.com/ghpvc/?username=Sohaibali07&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
